@@ -1,0 +1,10 @@
+{
+  "description": "Delivers a personalized daily workout dashboard with adaptive sessions and time-based options to simplify fitness routines and track functional health metrics.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
