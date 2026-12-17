@@ -1,13 +1,15 @@
 {
-  "name": "figma-make-app",
+  "name": "yyc3-fitfuel-prototype",
   "private": true,
   "version": "1.0.0",
   "type": "module",
+  "packageManager": "pnpm@10.27.0",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "format": "oxfmt"
+    "format": "oxfmt",
+    "test": "vitest run"
   },
   "dependencies": {
     "react": "^19.0.0",
@@ -22,6 +24,12 @@
     "@tailwindcss/vite": "^4.0.0",
     "oxfmt": "^0.2.0",
     "typescript": "^5.7.0",
-    "vite": "~8.1.7"
+    "vite": "~8.1.7",
+    "vitest": "^5.0.3"
+  },
+  "pnpm": {
+    "overrides": {
+      "source-map-js@>=1.0.0 <1.2.2": ">=1.2.2"
+    }
   }
 }
