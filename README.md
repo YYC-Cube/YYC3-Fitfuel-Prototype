@@ -20,6 +20,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-49%25-yellow)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 Fitfuel 健身训练应用高保真原型：覆盖训练主页、训练预览与动作播放、间歇/休息、进度与计划、个人主页与人工升级等完整用户旅程。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
