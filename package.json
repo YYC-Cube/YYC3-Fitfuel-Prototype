@@ -4,7 +4,19 @@
   "version": "1.0.0",
   "type": "module",
   "packageManager": "pnpm@10.27.0",
-  "keywords": ["yyc3-fitfuel-prototype", "ai-family", "coverage-gated", "dashboard", "fitness", "health", "nutrition", "prototype", "typescript", "yanyucloudcube", "yyc3"],
+  "keywords": [
+    "yyc3-fitfuel-prototype",
+    "ai-family",
+    "coverage-gated",
+    "dashboard",
+    "fitness",
+    "health",
+    "nutrition",
+    "prototype",
+    "typescript",
+    "yanyucloudcube",
+    "yyc3"
+  ],
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -15,6 +27,7 @@
     "coverage:badge": "node scripts/update-coverage-badge.mjs"
   },
   "dependencies": {
+    "@yyc3/i18n-core": "3.6.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
