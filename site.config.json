@@ -1,10 +1,15 @@
 {
-  "description": "Delivers a personalized daily workout dashboard with adaptive sessions and time-based options to simplify fitness routines and track functional health metrics.",
+  "description": "个性化每日健身仪表盘，提供自适应训练课程与基于时段的运动方案。",
   "robots": {
     "index": false
   },
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
+  },
+  "title": "YYC³ Fitfuel 健身原型",
+  "language": "zh-CN",
+  "icons": {
+    "icon": "/yyc3-icons/favicon/favicon.ico"
   }
 }

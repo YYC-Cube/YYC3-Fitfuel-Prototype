@@ -81,7 +81,7 @@ function figmaSiteConfiguration(config: FigmaSiteConfiguration): Plugin {
     return html.replace(`<!-- ${slotName} -->`, content)
   }
 
-  const title = config.title ?? "Figma Make App"
+  const title = config.title ?? "YYC³ 应用"
   const description = config.description ?? ''
   const favicon = config.icons?.icon ?? '/yyc3-icons/favicon/favicon.ico'
   const socialImage = config.openGraph?.image ?? ''
